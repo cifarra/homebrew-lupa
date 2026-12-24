@@ -1,9 +1,9 @@
 class Lupa < Formula
   desc "Local-first semantic image search server: CLI + REST API + MCP (CLIP + Qdrant)"
   homepage "https://github.com/cifarra/homebrew-lupa"
-  url "https://github.com/cifarra/homebrew-lupa/releases/download/v0.7.8/lupa-server-0.7.8-aarch64-apple-darwin.tar.gz"
-  sha256 "7d7b97a8f8e343f0e3310a0186d434f4c3dea85549cf621ca432ac68e38f68d9"
-  version "0.7.8"
+  url "https://github.com/cifarra/homebrew-lupa/releases/download/v0.7.9/lupa-server-0.7.9-aarch64-apple-darwin.tar.gz"
+  sha256 "24ef95f43ffb61c8bc2c06720ba1ca443c28f84e88b3e92cf4d20a171e487336"
+  version "0.7.9"
 
   depends_on arch: :arm64
   depends_on :macos
